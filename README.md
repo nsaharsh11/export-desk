@@ -2,6 +2,14 @@
 
 Research overseas businesses that sell, distribute or use an export product. Review supporting sources, save a shortlist, export CSV and draft outreach. Saved research stays in the visitor’s browser.
 
+## Run both services on Render Free
+
+The root `Dockerfile` builds the dashboard and starts a pinned SearXNG installation inside the same container. The public HTTP server reuses the existing search and contacts handlers. It listens on Render’s `PORT`. The SearXNG endpoint is bound to container loopback and stays internal.
+
+With authorized GitHub access in Render, select this repository and the root Dockerfile for a **Free** web service, or use the Free service declared in `render.yaml`. Use `/healthz` for readiness. Render builds the container on its servers, so your computer can be off while recruiters use the link. [Docker deployment](https://render.com/docs/docker) · [Free-tier limits](https://render.com/docs/free)
+
+The Render configuration uses SearXNG for live search and requires no API keys. It leaves optional AI review, contact verification and Gmail sending unavailable. Existing source excerpts and manual outreach drafts still work. The free service can take about a minute to wake after 15 minutes of inactivity.
+
 ## Set up SearXNG
 
 1. Install your own SearXNG instance or arrange access to an instance you control. The dashboard has no default public instance. Follow the [official installation instructions](https://docs.searxng.org/admin/installation-docker.html).

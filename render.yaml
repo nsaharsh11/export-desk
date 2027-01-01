@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: export-desk
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
