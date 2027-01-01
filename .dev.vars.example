@@ -1,0 +1,9 @@
+# Empty uses Tavily keyless. A configured Tavily key takes precedence.
+# Optional overrides: tavily_keyless, tavily, direct, searxng, serper.
+SEARCH_PROVIDER=
+TAVILY_API_KEY=
+GROQ_API_KEY=
+GROQ_MODEL=openai/gpt-oss-20b
+CONTACT_TOKEN_SECRET=
+SEARXNG_URL=
+SERPER_API_KEY=
